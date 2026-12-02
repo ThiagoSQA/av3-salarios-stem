@@ -1,0 +1,8 @@
+,valor
+registros_originais,62642.0
+duplicatas_exatas,0.0
+salario_base_nao_positivo,2304.0
+fora_do_iqr,3133.0
+percentil_99_9_usd,1200000.0
+excluidos_acima_do_percentil,58.0
+registros_finais,62579.0
